@@ -21,6 +21,7 @@ I may had you curiosity, now I hope I spiked your attention
 ### The different pages:
 1. Our USV electrical layout
 1. Our DGNSS
+1. The Depth Sensor
 1. Our Water-Cooling Loop
 1. Our Hull
 1. Our Stabilisation Technique
