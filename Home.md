@@ -4,7 +4,7 @@ This Wiki will help you understand different aspects of the project.
 
 # Glossary
 * Bathymetry: hydrographic survey
-* DGPS: Differential GPS (a technique to minimise some common error in two relatively close GPS receivers) _more on that in this page_
+* DGPS: Differential GPS (a technique to minimise most of the common errors in two relatively close GPS receivers) _more on that in this page_
 * USV: Unmanned Surface Vehicle
 
 # Brief description
