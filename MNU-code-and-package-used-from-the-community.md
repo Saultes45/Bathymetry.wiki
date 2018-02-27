@@ -12,9 +12,11 @@ can help:
 * https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
 
 ### Commands
-sudo cp /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf.sav
-sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf
-wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap
+`sudo cp /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf.sav`
+
+`sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf`
+
+`wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap`
 
 ### Config
 * IP address: 10.3.141.1
@@ -29,6 +31,23 @@ wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap
 
 
 # Datalog @ boot (sonar and GNSS receiver)
+## URL
+Look at solution 1 (on 3): every time you log in
+https://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up
+
+commands (this is not mine, I just pasted it from the forum):
+*  cd ~
+*  sudo nano superscript
+*  sudo nano .bashrc
+* ./superscript (add @ the end , append)
+
+## Dropbox
+\RFUSV\USV
+killScreenAfter5s.sh
+LogGNSSData.sh
+LogSonarData.sh
+
+\Data from sonar test\combined
 
 # 
 
