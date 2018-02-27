@@ -27,8 +27,21 @@ can help:
 * Password: same password as black laptop
 
 # IMU
+## URL
 
+**NO LIBRARY TO INSTALL**
 
+Make sure **I2C is enabled** (`sudo raspi-config`)
+
+Running on 3.3v
+
+* http://ozzmaker.com/python-code-for-berryimu-accelerometer-gyroscope-magnetometer-pressure-sensor/
+* https://github.com/mwilliams03/BerryIMU
+## Dropbox
+\RFUSV\USV
+* IMU.y
+* LSM9DS0.py
+* LSM9DS1.py
 
 # Datalog @ boot (sonar and GNSS receiver)
 ## URL
@@ -40,6 +53,7 @@ commands (this is not mine, I just pasted it from the forum):
 *  sudo nano superscript
 *  sudo nano .bashrc
 * ./superscript (add @ the end , append)
+* touch /home/pi/Desktop/EnableSuperScript.txt
 
 ## Dropbox
 \RFUSV\USV
