@@ -43,11 +43,12 @@ commands (this is not mine, I just pasted it from the forum):
 
 ## Dropbox
 \RFUSV\USV
-killScreenAfter5s.sh
-LogGNSSData.sh
-LogSonarData.sh
+* killScreenAfter5s.sh
+* LogGNSSData.sh
+* LogSonarData.sh
 
-\Data from sonar test\combined
+\Data from sonar test\combined\
+* superscript
 
 # 
 
