@@ -2,6 +2,27 @@
 Creating a wifi for downloading the configuration file from BS to the USV when the distance is short
 Matlab files to **generate config files** and **download them** will be uploaded.
 
+### Links
+good:
+* https://howtoraspberrypi.com/create-a-wi-fi-hotspot-in-less-than-10-minutes-with-pi-raspberry/
+* https://github.com/billz/raspap-webgui#manual-installation
+
+can help:
+* https://cdn-learn.adafruit.com/downloads/pdf/setting-up-a-raspberry-pi-as-a-wifi-access-point.pdf
+* https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
+
+### Commands
+sudo cp /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf.sav
+sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf
+wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap
+
+### Config
+* IP address: 10.3.141.1
+* Username: admin
+* Password: same password as black laptop
+* DHCP range: 10.3.141.50 to 10.3.141.255
+* SSID: raspi-USV-letter
+* Password: same password as black laptop
 
 # IMU
 
