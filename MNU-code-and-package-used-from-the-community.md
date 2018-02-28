@@ -1,3 +1,51 @@
+# Persistent names for the tty devices connected to the RPi
+
+## To find data about your devices
+`lsusb`
+
+For example to find the  _idProduct_ of  _ttyUSB1_
+
+`udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB1) | grep idProduct`
+
+## Now edit the rule file **AS SUDO**
+
+`cd /etc/udev/rules.d`
+
+`sudo nano ydnu.rules`
+
+ATTRS{idVendor}==\"0483\" ATTRS{idProduct}==\"a217\"
+ENV{ID_MM_DEVICE_IGNORE}=\"1\"
+
+ATTRS{idVendor}==\"10c4\" ATTRS{idProduct}==\"ea60\"
+ENV{ID_MM_DEVICE_IGNORE}=\"1\"
+
+ATTRS{idVendor}==\"0403\" ATTRS{idProduct}==\"6001\"
+ENV{ID_MM_DEVICE_IGNORE}=\"1\"
+
+## Now edit the 99-com file **AS SUDO**
+
+`sudo nano 99-com.rules`
+
+--> @ the beginning of the file: **NO PASTE, EDIT**
+
+SUBSYSTEM=="input", GROUP="input", MODE="0660"
+
+SUBSYSTEM=="i2c-dev", GROUP="i2c", MODE="0660"
+
+SUBSYSTEM=="spidev", GROUP="spi", MODE="0660"
+
+
+--> @ the end of the file: **APPEND**
+
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="a217", ATTRS{serial}=="00400024", SYMLINK+="sonar"
+
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AL01BW1G", SYMLINK+="RFBS"
+
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="0001"    , SYMLINK+="GPS" 
+
+
+
+
 # RPi as Access Point (AP)
 Creating a wifi for downloading the configuration file from BS to the USV when the distance is short
 Matlab files to **generate config files** and **download them** will be uploaded.
