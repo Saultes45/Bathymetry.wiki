@@ -26,7 +26,11 @@ ENV{ID_MM_DEVICE_IGNORE}=\"1\"
 
 `sudo nano 99-com.rules`
 
+(I saved this file (and the others as well) here just in case: [My Dropbox](https://www.dropbox.com/home/Serial%20Rpi%20tty))
+
 --> @ the beginning of the file: **NO PASTE, EDIT**
+
+***
 
 SUBSYSTEM=="input", GROUP="input", MODE="0660"
 
@@ -35,7 +39,12 @@ SUBSYSTEM=="i2c-dev", GROUP="i2c", MODE="0660"
 SUBSYSTEM=="spidev", GROUP="spi", MODE="0660"
 
 
+***
+
 --> @ the end of the file: **APPEND**
+
+***
+
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="a217", ATTRS{serial}=="00400024", SYMLINK+="sonar"
 
@@ -43,6 +52,8 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{seria
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="0001"    , SYMLINK+="GPS" 
 
+
+***
 
 
 
@@ -77,18 +88,30 @@ can help:
 
 `sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf`
 
-BE sure to have an intenet connection BEFORE this step, if there is no output in the terminal then that means it didn't work. AFTER the following step you should see a title in ascii art and some downloading taking place.
-Also for the matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link:
+BE sure to have an internet connection **BEFORE** this step.
+
+If there is _no output_ in the terminal then that means it _didn't work_. 
+
+**AFTER** the following step you should see a title in ascii art and some downloading taking place.
 
 `wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap`
 
 ### Config
 * IP address: 10.3.141.1
 * Username: admin
-* Password: same password as black laptop
+* Password: same password as black laptop [default: secret]
 * DHCP range: 10.3.141.50 to 10.3.141.255
-* SSID: raspi-USV-letter
-* Password: same password as black laptop
+* SSID: raspi-USV-letter [default: raspi-webgui]
+* Password: same password as black laptop [default: ChangeMe]
+
+Change some parameters:
+http://10.3.141.1/index.php?page=hostapd_conf
+-->Configure hotspot
++-->Basic
+ +-> SSID
+
+
+Also for the Matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link: 
 
 # IMU
 ## URL
