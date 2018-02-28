@@ -60,6 +60,19 @@ can help:
 * https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
 
 ### Commands
+
+`cd`
+
+`sudo ifconfig wlan0 down`
+
+`ifconfig`
+
+`sudo ifconfig wlan0 up`
+
+`ifconfig`
+
+
+
 `sudo cp /etc/wpa_supplicant/wpa_supplicant.conf /etc/wpa_supplicant/wpa_supplicant.conf.sav`
 
 `sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf`
