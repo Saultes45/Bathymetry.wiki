@@ -111,7 +111,7 @@ http://10.3.141.1/index.php?page=hostapd_conf
  +-> SSID
 
 
-Also for the Matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link: 
+Also for the Matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link: [Github](https://github.com/Saultes45/Bathymetry/blob/master/Base%20Station/ReadSonarCombine/SendConfigToUSVViaWiFi.m) 
 
 # IMU
 ## URL
@@ -121,6 +121,10 @@ Also for the Matlab for the automated connect (w/ WIN7 configuration to internet
 Make sure **I2C is enabled** (`sudo raspi-config`)
 
 Running on 3.3v
+
+Connect accordingly. On RPI3revB, only got it working on **BCM numbering ** 2 and 3. (0 and 1 not working, have to investigate)
+
+`i2cdetect -y 1`
 
 * http://ozzmaker.com/python-code-for-berryimu-accelerometer-gyroscope-magnetometer-pressure-sensor/
 * https://github.com/mwilliams03/BerryIMU
