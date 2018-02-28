@@ -1,6 +1,6 @@
 # Content
-1. Persistent names for the tty devices connected to the RPi
-1. RPi as Access Point (AP)
+1. [Persistent names for the tty devices connected to the RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
+1. [RPi as Access Point (AP)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
 1. IMU
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
