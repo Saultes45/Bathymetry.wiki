@@ -77,6 +77,9 @@ can help:
 
 `sudo cp /dev/null /etc/wpa_supplicant/wpa_supplicant.conf`
 
+BE sure to have an intenet connection BEFORE this step, if there is no output in the terminal then that means it didn't work. AFTER the following step you should see a title in ascii art and some downloading taking place.
+Also for the matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link:
+
 `wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap`
 
 ### Config
