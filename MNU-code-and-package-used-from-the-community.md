@@ -160,6 +160,12 @@ commands (this is not mine, I just pasted it from the forum):
 * LogGNSSData.sh
 * LogSonarData.sh
 
+Check before use:
+
+* `sudo chmod +x yyyyyyy.sh`
+* path to the different files
+* name of the tty devices
+
 \Data from sonar test\combined\
 * superscript
 
