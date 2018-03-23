@@ -187,3 +187,15 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=80925
 ## Sakis3g interactive
 https://github.com/Trixarian/sakis3g-source
 ## Option 4. Office (oa.)
+
+
+# Dropbox for RPi
+
+follow the directions @ this [address](https://github.com/andreafabrizi/Dropbox-Uploader/blob/master/dropbox_uploader.sh)
+
+Use the following for python code:
+`from subprocess import call
+
+Upload = "home/pi/Dropbox_Uploader/dropbox_uploader.sh upload path/to/file dropbox_filename"
+
+call ([Upload], shell=True)`
