@@ -5,6 +5,16 @@
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
 
+Mounting volumes at startup (shell don't work even as sudo)
+https://www.raspberrypi.org/forums/viewtopic.php?t=91677
+
+sudo nano ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf 
+
+go to the section called [volumes]
+
+or via desktop by going to file organizer, edit preferences, volume management
+
+
 https://raspberrypi.stackexchange.com/questions/3200/wifi-bring-wlan0-up-on-boot?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
 I changed auto to allow-hotplug for wlan0 in my /etc/network/interfaces, see below:
 
