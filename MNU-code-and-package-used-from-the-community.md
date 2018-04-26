@@ -5,6 +5,14 @@
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
 
+
+CRC32 install
+
+from: https://stackoverflow.com/questions/42522395/fixing-crc32-tool-not-found-on-ubuntu?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+
+sudo apt-get install libarchive-zip-perl
+
+
 Mounting volumes at startup (shell don't work even as sudo)
 https://www.raspberrypi.org/forums/viewtopic.php?t=91677
 
