@@ -5,6 +5,15 @@
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
 
+https://raspberrypi.stackexchange.com/questions/3200/wifi-bring-wlan0-up-on-boot?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+I changed auto to allow-hotplug for wlan0 in my /etc/network/interfaces, see below:
+
+sudo hciconfig wlan0 down
+pi@raspbmc:~$ cat /etc/network/interfaces
+#auto wlan0
+allow-hotplug wlan0
+iface wlan0 inet dhcp
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
 
 # Persistent names for the tty devices connected to the RPi
 
@@ -58,8 +67,13 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="a217", ATTRS{seria
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AL01BW1G", SYMLINK+="RFBS"
 
+GPS as Ublox via adafruit USB tu serial adaptor
 SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="0001"    , SYMLINK+="GPS" 
 
+GPS as Skytraq via its own USB to serial adaptor(soldered on the breakout board)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="", ATTRS{idProduct}=="", ATTRS{serial}==""    , SYMLINK+="GPS"
+
+CRC32, command not found when autostart @ boot:
 
 ***
 
