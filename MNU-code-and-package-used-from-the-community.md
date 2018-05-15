@@ -1,12 +1,15 @@
 # Content
+1. CRC32
+1. Automount volumes
 1. [Persistent names for the tty devices connected to the RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
 1. [RPi as Access Point (AP)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
 1. IMU
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
+1. Dropbox for RPi
 
 
-CRC32 install
+# CRC32 install
 
 from: https://stackoverflow.com/questions/42522395/fixing-crc32-tool-not-found-on-ubuntu?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
 
@@ -168,6 +171,14 @@ Connect accordingly. On RPI3revB, only got it working on **BCM numbering ** 2 an
 
 * http://ozzmaker.com/python-code-for-berryimu-accelerometer-gyroscope-magnetometer-pressure-sensor/
 * https://github.com/mwilliams03/BerryIMU
+
+`git clone http://github.com/mwilliams03/BerryIMU.git`
+
+and after download:
+
+`cd BerryIMU/python-BerryIMU-gryo-accel-compass-filters`
+
+
 ## Dropbox
 \RFUSV\USV
 * IMU.y
