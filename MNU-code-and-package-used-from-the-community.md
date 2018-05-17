@@ -1,4 +1,6 @@
 # Content
+
+1.
 1. CRC32
 1. Automount volumes
 1. [Persistent names for the tty devices connected to the RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
@@ -7,6 +9,23 @@
 1. Datalog @ boot (sonar and GNSS receiver)
 1. 3G module Huawei (E303h-2)
 1. Dropbox for RPi
+
+Berryboot or NOOB(stretch)
+## berryboot (quadcore for new HW)
+No need for any software 
+https://www.howtogeek.com/170794/ask-htg-how-can-i-reclaim-the-full-capacity-of-an-sd-card/
+https://www.berryterminal.com/doku.php/berryboot
+
+`diskpart`
+
+`list disk`
+
+`select disk #`
+
+`clean`
+
+Now check and  _**Disk Manager**_
+format as FAT32 (quick)
 
 
 # CRC32 install
