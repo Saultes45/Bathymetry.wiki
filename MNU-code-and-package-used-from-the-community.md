@@ -17,6 +17,8 @@
 
 `git clone https://github.com/tomojitakasu/RTKLIB.git`
 
+https://gnss.co/2014/07/17/rtklib-on-raspberry-pi/
+
 ## plus demo5 from RTK explorer
 
 ` http://rtkexplorer.com/downloads/rtklib-code/`
