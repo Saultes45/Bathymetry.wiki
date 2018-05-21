@@ -12,6 +12,21 @@
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
+
+# Static IP
+
+# netcat
+
+sudo apt-get install socat
+
+https://www.cyberciti.biz/faq/linux-unix-tcp-port-forwarding/
+
+while true; do
+  socat tcp-listen:54321,reuseaddr /dev/ttyUSB0,b115200,raw,echo=0
+done
+
+https://raspberrypi.stackexchange.com/questions/15382/raspberry-pi-used-as-a-cheap-serial-to-wlan-converter?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+
 # RTKlib for Linux
 
 ## normal
