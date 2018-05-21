@@ -246,11 +246,15 @@ Look at solution 1 (on 3): every time you log in:
 https://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up
 
 commands (this is not mine, I just pasted it from the forum):
-*  cd ~
-*  sudo nano superscript
-*  sudo nano .bashrc
-* ./superscript (add @ the end , append)
-* touch /home/pi/Desktop/EnableSuperScript.txt
+`cd ~
+
+sudo nano superscript
+
+sudo nano .bashrc
+
+./superscript (add @ the end , append)
+
+touch /home/pi/Desktop/EnableSuperScript.txt`
 
 ## Dropbox
 
