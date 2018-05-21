@@ -1,17 +1,18 @@
 # Content
 
-1. RTKlib
-1. Berryboot or NOOB(stretch)
-1. CRC32
-1. Automount volumes
-1. [Persistent names for the tty devices connected to the RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
+1. [RTKlib for Linux](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
+1. [Berryboot or NOOB(stretch)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [CRC32](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [Wlan0 up on boot](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [Automount volumes](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [Persistent tty devices name](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
 1. [RPi as Access Point (AP)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#rpi-as-access-point-ap)
-1. IMU
-1. Datalog @ boot (sonar and GNSS receiver)
-1. 3G module Huawei (E303h-2)
-1. Dropbox for RPi
+1. [IMU](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [Script @ boot](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
-# RTKlib
+# RTKlib for Linux
 
 ## normal
 
@@ -25,10 +26,12 @@ https://gnss.co/2014/07/17/rtklib-on-raspberry-pi/
 
 
 # Berryboot or NOOB(stretch)
+
 ## berryboot (quadcore for new HW)
+
 No need for any software 
-https://www.howtogeek.com/170794/ask-htg-how-can-i-reclaim-the-full-capacity-of-an-sd-card/
-https://www.berryterminal.com/doku.php/berryboot
+1. https://www.howtogeek.com/170794/ask-htg-how-can-i-reclaim-the-full-capacity-of-an-sd-card/
+1. https://www.berryterminal.com/doku.php/berryboot
 
 `diskpart`
 
@@ -39,39 +42,45 @@ https://www.berryterminal.com/doku.php/berryboot
 `clean`
 
 Now check and  _**Disk Manager**_
+
 format as FAT32 (quick)
 
 
-# CRC32 install
+# CRC32
 
-from: https://stackoverflow.com/questions/42522395/fixing-crc32-tool-not-found-on-ubuntu?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+https://stackoverflow.com/questions/42522395/fixing-crc32-tool-not-found-on-ubuntu?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
 
-sudo apt-get install libarchive-zip-perl
+`sudo apt-get install libarchive-zip-perl`
 
+# Automount volumes
 
 Mounting volumes at startup (shell don't work even as sudo)
+
 https://www.raspberrypi.org/forums/viewtopic.php?t=91677
 
-sudo nano ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf 
+`sudo nano ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf`
 
 go to the section called [volumes]
 
 or via desktop by going to file organizer, edit preferences, volume management
 
+# Wifi - bring wlan0 up on boot
 
 https://raspberrypi.stackexchange.com/questions/3200/wifi-bring-wlan0-up-on-boot?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+
 I changed auto to allow-hotplug for wlan0 in my /etc/network/interfaces, see below:
 
-sudo hciconfig wlan0 down
+`sudo hciconfig wlan0 down
 pi@raspbmc:~$ cat /etc/network/interfaces
 #auto wlan0
 allow-hotplug wlan0
 iface wlan0 inet dhcp
-    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`
 
-# Persistent names for the tty devices connected to the RPi
+# Persistent tty devices name
 
 ## To find data about your devices
+
 `lsusb`
 
 For example to find the  _idProduct_ of  _ttyUSB1_
@@ -97,7 +106,7 @@ ENV{ID_MM_DEVICE_IGNORE}=\"1\"
 
 `sudo nano 99-com.rules`
 
-(I saved this file (and the others as well) here just in case: [My Dropbox](https://www.dropbox.com/home/Serial%20Rpi%20tty))
+(I saved this file (and the others as well) here just in case: [My Dropbox](https://www.dropbox.com/home)
 
 --> @ the beginning of the file: **NO PASTE, EDIT**
 
@@ -134,6 +143,7 @@ CRC32, command not found when autostart @ boot:
 
 
 # RPi as Access Point (AP)
+
 Creating a wifi for downloading the configuration file from BS to the USV when the distance is short
 Matlab files to **generate config files** and **download them** will be uploaded.
 
@@ -181,15 +191,23 @@ If there is _no output_ in the terminal then that means it _didn't work_.
 * Password: same password as black laptop [default: ChangeMe]
 
 Change some parameters:
-http://10.3.141.1/index.php?page=hostapd_conf
--->Configure hotspot
-+-->Basic
- +-> SSID
 
+http://10.3.141.1/index.php?page=hostapd_conf
+
+Configure hotspot/
+
+├── Basic/
+
+│   ├── ..
+
+│   ├── SSID
+
+│
 
 Also for the Matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link: [Github](https://github.com/Saultes45/Bathymetry/blob/master/Base%20Station/ReadSonarCombine/SendConfigToUSVViaWiFi.m) 
 
 # IMU
+
 ## URL
 
 **NO LIBRARY TO INSTALL**
@@ -213,14 +231,18 @@ and after download:
 
 
 ## Dropbox
+
 \RFUSV\USV
+
 * IMU.y
 * LSM9DS0.py
 * LSM9DS1.py
 
 # Datalog @ boot (sonar and GNSS receiver)
+
 ## URL
-Look at solution 1 (on 3): every time you log in
+
+Look at solution 1 (on 3): every time you log in:
 https://raspberrypi.stackexchange.com/questions/8734/execute-script-on-start-up
 
 commands (this is not mine, I just pasted it from the forum):
@@ -231,6 +253,7 @@ commands (this is not mine, I just pasted it from the forum):
 * touch /home/pi/Desktop/EnableSuperScript.txt
 
 ## Dropbox
+
 \RFUSV\USV
 * killScreenAfter5s.sh
 * LogGNSSData.sh
@@ -248,6 +271,7 @@ Check before use:
 # 
 
 # 3G module Huawei (E303h-2)
+
 ### Tuto
 http://www.instructables.com/id/Raspberry-Pi-as-a-3g-Huawei-E303-wireless-Edima/
 http://alexanderhoughton.co.uk/blog/guide-sending-an-sms-with-raspberry-pilinux-huawei-e303-mobile-dongle/
@@ -259,7 +283,9 @@ https://shkspr.mobi/blog/2012/07/3g-internet-on-raspberry-pi-success/
 http://www.draisberghof.de/usb_modeswitch/bb/viewtopic.php?f=4&t=1734&start=15
 https://www.raspberrypi.org/forums/viewtopic.php?t=80925
 ## usb-switchmode
+
 ## ppp
+
 ## Sakis3g interactive
 https://github.com/Trixarian/sakis3g-source
 ## Option 4. Office (oa.)
