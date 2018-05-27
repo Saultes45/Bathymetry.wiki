@@ -12,6 +12,19 @@
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
+# Festo PLC
+
+Need to connect via FTP?
+https://www.festo.com/net/SupportPortal/Files/430987/Boot%20Application%20loading%20without%20CoDeSys%20(V3.5)%20.pdf
+https://www.festo.com/net/SupportPortal/Files/450143/How_to_use_FTP_and_TFTP.pdf
+
+Device        |    Default IP address
+
+CPX-CEC       |   192.168.2.50
+
+CECC-X-...    |   192.168.4.2
+
+CECC-S/D/LK   |   192.168.2.20
 
 # Static IP
 
