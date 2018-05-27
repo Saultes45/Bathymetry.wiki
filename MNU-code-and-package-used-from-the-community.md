@@ -17,13 +17,15 @@
 
 # netcat
 
-sudo apt-get install socat
+`sudo apt-get install socat`
 
 https://www.cyberciti.biz/faq/linux-unix-tcp-port-forwarding/
 
-while true; do
-  socat tcp-listen:54321,reuseaddr /dev/ttyUSB0,b115200,raw,echo=0
-done
+`while true; do`
+
+`  socat tcp-listen:54321,reuseaddr /dev/ttyUSB0,b115200,raw,echo=0`
+
+`done`
 
 https://raspberrypi.stackexchange.com/questions/15382/raspberry-pi-used-as-a-cheap-serial-to-wlan-converter?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
 
@@ -77,7 +79,7 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=91677
 
 go to the section called [volumes]
 
-or via desktop by going to file organizer, edit preferences, volume management
+or via desktop by going to [file organizer], edit [preferences], [volume management]
 
 # Wifi - bring wlan0 up on boot
 
@@ -85,12 +87,15 @@ https://raspberrypi.stackexchange.com/questions/3200/wifi-bring-wlan0-up-on-boot
 
 I changed auto to allow-hotplug for wlan0 in my /etc/network/interfaces, see below:
 
-`sudo hciconfig wlan0 down
-pi@raspbmc:~$ cat /etc/network/interfaces
-#auto wlan0
-allow-hotplug wlan0
-iface wlan0 inet dhcp
-    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`
+`sudo hciconfig wlan0 down`
+
+`pi@raspbmc:~$ cat /etc/network/interfaces`
+
+`#auto wlan0`
+
+`allow-hotplug wlan0`
+
+`iface wlan0 inet dhcp wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf`
 
 # Persistent tty devices name
 
@@ -211,13 +216,13 @@ http://10.3.141.1/index.php?page=hostapd_conf
 
 Configure hotspot/
 
-├── Basic/
++-- Basic/
 
-│   ├── ..
+¦   +-- ..
 
-│   ├── SSID
+¦   +-- SSID
 
-│
+¦
 
 Also for the Matlab for the automated connect (w/ WIN7 configuration to internet profiles) click on that link: [Github](https://github.com/Saultes45/Bathymetry/blob/master/Base%20Station/ReadSonarCombine/SendConfigToUSVViaWiFi.m) 
 
@@ -285,18 +290,30 @@ Check before use:
 * name of the tty devices
 
 \Data from sonar test\combined\
-* superscript
-
+* `superscript`
 # 
 
 # 3G module Huawei (E303h-2)
 
-### Tuto
+## Status Led
+
+Indicator: It indicates the status of the USB Stick.
+1. Green,	blinking twice every 2s		The USB Stick is powered on.
+1. Green,	blinking once every 2s		The USB Stick is registering with a 2G network.
+1. Blue, 	blinking once every 2s		The USB Stick is registering with a 3G/3G+ network.
+1. Green, 	solid						The USB Stick is connected to a 2G network.
+1. Blue, 	solid						The USB Stick is connected to a 3G network.
+1. Cyan, 	solid						The USB Stick is connected to a 3G+ network.
+1. Off									The USB Stick is removed.
+
+## Tuto
 http://www.instructables.com/id/Raspberry-Pi-as-a-3g-Huawei-E303-wireless-Edima/
 http://alexanderhoughton.co.uk/blog/guide-sending-an-sms-with-raspberry-pilinux-huawei-e303-mobile-dongle/
 http://alexanderhoughton.co.uk/blog/guide-sending-an-sms-with-raspberry-pilinux-huawei-e303-mobile-dongle/
+
 ### Spark
 https://www.spark.co.nz/help/mobile/set-up/set-up-mobile/
+
 ### Not sure but can help
 https://shkspr.mobi/blog/2012/07/3g-internet-on-raspberry-pi-success/
 http://www.draisberghof.de/usb_modeswitch/bb/viewtopic.php?f=4&t=1734&start=15
@@ -307,7 +324,9 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=80925
 
 ## Sakis3g interactive
 https://github.com/Trixarian/sakis3g-source
-## Option 4. Office (oa.)
+
+Choose Option 4. Office (oa.)
+
 
 
 # Dropbox for RPi
