@@ -271,6 +271,9 @@ Connect accordingly. On RPI3revB, only got it working on **BCM numbering ** 2 an
 
 `i2cdetect -y 1`
 
+You should see this:
+
+
 * http://ozzmaker.com/python-code-for-berryimu-accelerometer-gyroscope-magnetometer-pressure-sensor/
 * https://github.com/mwilliams03/BerryIMU
 
@@ -278,7 +281,15 @@ Connect accordingly. On RPI3revB, only got it working on **BCM numbering ** 2 an
 
 and after download:
 
-`cd BerryIMU/python-BerryIMU-gryo-accel-compass-filters`
+`cd /home/pi/BerryIMU/python-BerryIMU-gryo-accel-compass-filters`
+
+Before startting the file, you need to modify the addresses for (MAG+ACC) and (GYR)
+1. open `LSM9DS0.py`
+1. at the very top, edit: 
+
+> LSM9DS0_MAG_ADDRESS	=	0x1D			
+> LSM9DS0_ACC_ADDRESS	=	0x1D			
+> LSM9DS0_GYR_ADDRESS =       0x6B 
 
 
 ## Dropbox
