@@ -187,24 +187,33 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="a217", ATTRS{seria
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AL01BW1G", SYMLINK+="RFBS"
 
-GPS as Ublox via adafruit USB tu serial adaptor
+GPS as Ublox via adafruit USB tu serial adaptor:
+
 SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="0001"    , SYMLINK+="GPS" 
 
-GPS as Skytraq via its own USB to serial adaptor(soldered on the breakout board)
+GPS as Skytraq via its own USB to serial adaptor(soldered on the breakout board):
+
 SUBSYSTEM=="tty", ATTRS{idVendor}=="", ATTRS{idProduct}=="", ATTRS{serial}==""    , SYMLINK+="GPS"
 
 CRC32, command not found when autostart @ boot:
 
 ***
 
-> Shell check if file is present
+Shell check if file is present:
 > #!/bin/bash
+
 > file="/etc/hosts"
+
 > if [ -f "$file" ]
+
 > then
+
 > 	echo "$file found."
+
 > else
+
 > 	echo "$file not found."
+
 > fi
 
 
@@ -218,6 +227,16 @@ Add a line __BEFORE__ `@xscreensaver`
 
 
 https://www.raspberrypi.org/forums/viewtopic.php?t=65607
+
+Lxsession
+
+Each line in ~/.config/lxsession/LXDE/autostart represents a command to be executed. If a line starts with @, and the command following it crashes, the command is automatically re-executed. For example:
+
+> ~/.config/lxsession/LXDE/autostart
+
+> @lxterminal
+
+> @leafpad
 
 # RPi as Access Point (AP)
 
