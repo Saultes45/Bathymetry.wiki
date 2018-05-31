@@ -197,7 +197,27 @@ CRC32, command not found when autostart @ boot:
 
 ***
 
+> Shell check if file is present
+> #!/bin/bash
+> file="/etc/hosts"
+> if [ -f "$file" ]
+> then
+> 	echo "$file found."
+> else
+> 	echo "$file not found."
+> fi
 
+
+Only on LXDE desktop:
+
+`nano etc/xdg/lxsession/LXDE/autostart`
+
+Add a line __BEFORE__ `@xscreensaver`
+
+`@lxterminal --command "/home/pi/xxx.shl"` 
+
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=65607
 
 # RPi as Access Point (AP)
 
