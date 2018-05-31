@@ -17,10 +17,25 @@ not install in a basic Debian package
 
 quit screen session: ctrl a --> K uppercase --> y
 
+# Open a new terminal window from shell
+
+lxterminal with argument
+
+#Shortcuts in 
+
+lxterminal 0.2.0-1 (vivid) has a property tab for shortcuts.
+
+In previous versions, there is no such possibility. I also tried to use the configuration of the newer version with the older version. It does not work.
+
+Start the terminal:
+1. Click Edit > Preferences
+1. Select the Shortcuts tab
+1. Make your changes
 
 # Festo PLC
 
 Need to connect via FTP?
+
 https://www.festo.com/net/SupportPortal/Files/430987/Boot%20Application%20loading%20without%20CoDeSys%20(V3.5)%20.pdf
 https://www.festo.com/net/SupportPortal/Files/450143/How_to_use_FTP_and_TFTP.pdf
 
