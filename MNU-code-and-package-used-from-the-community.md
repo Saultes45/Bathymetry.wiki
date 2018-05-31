@@ -12,6 +12,12 @@
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
+#screen
+not install in a basic Debian package
+
+quit screen session: ctrl a --> K uppercase --> y
+
+
 # Festo PLC
 
 Need to connect via FTP?
