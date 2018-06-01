@@ -12,6 +12,18 @@
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
+# SSH welcome screen
+
+Change the SSH Login Message
+https://www.daveperrett.com/articles/2007/03/27/change-the-ssh-login-message/
+
+ sudo vi /etc/ssh/sshd_config
+
+ sudo vi /etc/ssh/sshd_config
+
+sudo vi /etc/banner
+
+
 #screen
 not install in a basic Debian package
 
