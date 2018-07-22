@@ -453,3 +453,31 @@ Use the following for python code:
 Upload = "home/pi/Dropbox_Uploader/dropbox_uploader.sh upload path/to/file dropbox_filename"
 
 call ([Upload], shell=True)`
+
+
+Battery 18650 with RTC and UART
+
+to get the shell
+
+sudo su
+
+modprobe i2c-dev
+
+echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
+
+hwclock -r
+
+hwclock -s
+
+
+and
+
+minicom -s
+
+ttyS0 9600 
+
+Esc two times
+
+both switches on UP position (toward ON). Check red led on PC side wehen sending data
+
+
