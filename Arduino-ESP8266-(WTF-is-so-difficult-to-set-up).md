@@ -1,3 +1,5 @@
+Portable version 1.6.5
+
 https://www.instructables.com/id/Portable-installation-guide-of-Arduino-IDE-v165-fo/
 
 https://github.com/esp8266/Arduino/issues/4592
@@ -12,7 +14,9 @@ Yet another problem because of windows 7 (but fixed in win10) of the path charac
 
 `#include <bits/c++config.h>`
 
-so, following https://github.com/esp8266/Arduino/issues/1631, you have to move your arduino folder as close as possible to the root. I used a USB3 flash drive but it took aaaaaages to cut/paste but it worked:
+so, following https://github.com/esp8266/Arduino/issues/1631, you have to move your arduino folder as close as possible to the root. I used a USB3 flash drive (move the **complete ** folder): F:\arduino-1.6.5-r5
+
+but it took **aaaaaages **to cut/paste but it worked for > File->Examples-> ESP8266->blink:
 
 
 > Sketch uses 222,193 bytes (51%) of program storage space. Maximum is 434,160 bytes.
