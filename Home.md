@@ -14,7 +14,8 @@ True some projects have seen the light since *insert ref here* and some are even
 1. Here we are dealing with a **swarm** of USVs. Yes, **5 to 10 USVs** scanning the bottom of the sea
 1. We want to scan the area where the **waves** are frequent and contains a lot of energy (we are implementing active stabilization techniques)
 1. We use a different kind of **propulsion method**, and spoiler alert, it is better (for our project) than rudder/propeller type.
-1. We built an ** optimized autopilot** that is super secure (Not Pixhawk or APM)
+1. We built an **optimized autopilot** that is super secure (Not Pixhawk or APM)
+1. APM is not that good for differential steering boat, we got away with selecting our rover as a car but there is a snaking motion we can't seem to remove
 1. We use our **own DGPS Base station** and it is not a 100,000$ solution
 
 I may have your curiosity, now I hope I spiked your attention
