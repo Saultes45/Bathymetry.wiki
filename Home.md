@@ -50,3 +50,4 @@ Let's keep it organized per year.
 * 2016: A French student from an engineering school in Nantes (6-month internship)
 * summer 2016-start of 2017: 4 summer students have been allocated to different projects, including mine
 * summer 2017-start of 2018: 2 summer students 
+* summer 2018-start of 2019: 3 summer students (multi-job PCB & IMU / Stewart platform / Sonar)
