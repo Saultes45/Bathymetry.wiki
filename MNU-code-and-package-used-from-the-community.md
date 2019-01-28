@@ -12,6 +12,16 @@
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 
+
+
+# Change default web browser
+
+For example Dillo is a minimal preinstalled one:
+
+sudo update-alternatives --config x-www-browser
+
+
+
 # SSH welcome screen
 
 Change the SSH Login Message
