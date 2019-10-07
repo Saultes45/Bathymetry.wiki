@@ -11,6 +11,7 @@
 1. [Script @ boot](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [3G module Huawei (E303h-2)](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
+1. Question and read answer in shell scripts
 
 # Pip upgrade all packages
 
@@ -498,4 +499,6 @@ Esc two times
 
 both switches on UP position (toward ON). Check red led on PC side wehen sending data
 
+# Shell user prompt  y/n question
 
+https://stackoverflow.com/questions/23202022/shell-user-prompt-y-n
