@@ -474,22 +474,22 @@ Upload = "home/pi/Dropbox_Uploader/dropbox_uploader.sh upload path/to/file dropb
 call ([Upload], shell=True)`
 
 
-Battery 18650 with RTC and UART
+# Battery 18650 with RTC and UART
 
 to get the shell
 
-sudo su
+`sudo su`
 
-modprobe i2c-dev
+`modprobe i2c-dev`
 
-echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
+`echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device`
 
-hwclock -r
+`hwclock -r`
 
-hwclock -s
+`hwclock -s`
 
 
-and
+# Minicom
 
 minicom -s
 
