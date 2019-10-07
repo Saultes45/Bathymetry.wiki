@@ -478,6 +478,8 @@ call ([Upload], shell=True)`
 
 to get the shell
 
+`i2cdetect -y 1`
+
 `sudo su`
 
 `modprobe i2c-dev`
