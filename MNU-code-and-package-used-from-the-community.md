@@ -225,6 +225,17 @@ For example to read from ttyUSB0:
 
 `cat /dev/ttyS0`
 
+If really you want to be fancy, you could use screen (you may have to install it)
+
+`sudo apt-get install screen`
+
+or even better, **minicom** (terminal interface)
+
+`sudo apt-get install minicom`
+
+**You NEED to be sudo** for setting the config file and Exit then `Ctrl + A` , `Q`
+
+
 For example to find the  _idProduct_ of  _ttyUSB1_
 
 `udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB1) | grep idProduct`
