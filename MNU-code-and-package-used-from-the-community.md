@@ -187,39 +187,43 @@ I changed auto to allow-hotplug for wlan0 in my /etc/network/interfaces, see bel
 `lsusb`
 
 You should see something like:
-dlinano@jetson-nano:/dev$ lsusb
-Bus 002 Device 002: ID 0bda:0411 Realtek Semiconductor Corp. 
-Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
-Bus 001 Device 003: ID 8087:0a2b Intel Corp. 
-Bus 001 Device 009: ID 413c:2110 Dell Computer Corp. 
-Bus 001 Device 007: ID 413c:1010 Dell Computer Corp. 
-Bus 001 Device 006: ID 0461:4d15 Primax Electronics, Ltd Dell Optical Mouse
-Bus 001 Device 008: ID 2563:0526  
-Bus 001 Device 004: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
-Bus 001 Device 002: ID 0bda:5411 Realtek Semiconductor Corp. 
-Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+
+> dlinano@jetson-nano:/dev$ lsusb
+> Bus 002 Device 002: ID 0bda:0411 Realtek Semiconductor Corp. 
+> Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+> Bus 001 Device 003: ID 8087:0a2b Intel Corp. 
+> Bus 001 Device 009: ID 413c:2110 Dell Computer Corp. 
+> Bus 001 Device 007: ID 413c:1010 Dell Computer Corp. 
+> Bus 001 Device 006: ID 0461:4d15 Primax Electronics, Ltd Dell Optical Mouse
+> Bus 001 Device 008: ID 2563:0526  
+> Bus 001 Device 004: ID 10c4:ea60 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
+> Bus 001 Device 002: ID 0bda:5411 Realtek Semiconductor Corp. 
+> Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 THEN YOU CAN TRY something like that on different usb ports:
 
 `udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB1) | grep idProduct`
 
-And just replace /dev/ttyUSB0  by anything you think is your device tty 
+And just replace `/dev/ttyUSB0`  by anything you think is your device tty 
+
+
 If the is a device at this tty, you will see somthing like:
 
-udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB0) | grep idProduct
-    ATTRS{idProduct}=="ea60"
-    ATTRS{idProduct}=="5411"
-    ATTRS{idProduct}=="0002"
+> udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB0) | grep idProduct
+>     ATTRS{idProduct}=="ea60"
+>     ATTRS{idProduct}=="5411"
+>     ATTRS{idProduct}=="0002"
 
 else you will see something like:
 
-dlinano@jetson-nano:/dev$ udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB0) | grep idProduct
-device node not found
-info: option requires an argument -- 'p'
+> dlinano@jetson-nano:/dev$ udevadm info -a -p $(udevadm info -q path -n /dev/ttyUSB0) | grep idProduct
+> device node not found
+> info: option requires an argument -- 'p'
 
+to make sure you get the correct serial port, just read from it (that is if the device is continuously sending and is not waiting for data like while(!Serial.available()))
+For example to read from ttyUSB0:
 
-
-
+`cat /dev/ttyS0`
 
 For example to find the  _idProduct_ of  _ttyUSB1_
 
