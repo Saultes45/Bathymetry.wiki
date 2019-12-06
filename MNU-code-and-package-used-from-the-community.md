@@ -233,8 +233,40 @@ or even better, **minicom** (terminal interface)
 
 `sudo apt-get install minicom`
 
-**You NEED to be sudo** for setting the config file and Exit then `Ctrl + A` , `Q`
+**You NEED to be sudo** for setting the config file
 
+To **run**:  `dlinano@jetson-nano:/dev$ sudo minicom -s`
+
+To **exit**: then `Ctrl + A` , `Q`
+
+And try: 
+
+`cd ~/RTKLIB/app/str2str/gcc`
+
+`sudo ./str2str -in serial://ttyUSB0#ubx -out tcpsvr://:9000#rtcm3`
+
+There is no possibility to have a file INI to it but you can check the list of parameters by using:
+
+`./str2str -h`
+
+Use the option -msg to specify the output RTCM messages.
+
+
+But wait, there is a possibility to use `ini` or `conf` files for `rtksrv` with the `-o` option. Also there a a ton of already made conf files.
+
+for better exmples of conf files, just follow:
+
+1. https://github.com/rtklibexplorer/RTKLIB
+
+1. https://community.emlid.com/t/neo-m8t-with-rtkrcv-on-raspberry-pi-3/5521
+
+For linux, only thoses CUI are available
+
+>     ./rtkrcv        RTKRCV        (CUI) *
+>     ./rnx2rtkp      RNX2RTKP      (CUI) *
+>     ./pos2kml       POS2KML       (CUI) *
+>     ./convbin       CONVBIN       (CUI) *
+>     ./str2str       STR2STR       (CUI) *
 
 For example to find the  _idProduct_ of  _ttyUSB1_
 
