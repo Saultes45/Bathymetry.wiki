@@ -13,6 +13,15 @@
 1. [Dropbox for RPi](https://github.com/Saultes45/Bathymetry/wiki/MNU-code-and-package-used-from-the-community#)
 1. Question and read answer in shell scripts
 
+
+Create a script that waits for user input
+
+`#!/bin/bash`
+
+`read -p " Press any key to continue..." -n1 -s -e`
+
+don't forget the `chmod +x` and run with `./mybootscript.sh `
+
 # Pip upgrade all packages
 
 `import pkg_resources`
@@ -315,7 +324,7 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="a217", ATTRS{seria
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AL01BW1G", SYMLINK+="RFBS"
 
-GPS as Ublox via adafruit USB tu serial adaptor:
+GPS as Ublox via adafruit USB to serial adaptor:
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="0001"    , SYMLINK+="GPS" 
 
